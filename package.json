@@ -1,0 +1,27 @@
+{
+  "name": "red-contrib-raidth",
+  "version": "1.0.0",
+  "description": "Test node-red contrib",
+  "main": "node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaidThabet/node-red-contrib-raidth.git"
+  },
+  "keywords": [
+    "node-red"
+  ],
+  "author": "Raid Thabet",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/RaidThabet/node-red-contrib-raidth/issues"
+  },
+  "homepage": "https://github.com/RaidThabet/node-red-contrib-raidth#readme",
+  "node-red": {
+    "nodes": {
+      "raidthabet": "node.js"
+    }
+  }
+}
